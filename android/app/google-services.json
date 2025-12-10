@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "852254435296",
+    "firebase_url": "https://my-chat-app-6d72a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "my-chat-app-6d72a",
+    "storage_bucket": "my-chat-app-6d72a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:852254435296:android:9ade42097277ea345e2d85",
+        "android_client_info": {
+          "package_name": "baoht.vku.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABUQiIEQlbI6oI6VeTOIIN9-WIfZerWpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
